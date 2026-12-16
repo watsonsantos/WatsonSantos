@@ -11,9 +11,6 @@ I build booking websites and online catalogues for local businesses, and I devel
 **[Dueto Vibes](https://www.duetovibes.com/)**  
 A digital gift for couples. I built an editor that turns photos, a message, and a song into a personal page you can share with a link or a printable QR card.
 
-**Encantos Monteverde · [Source code](https://github.com/watsonsantos/landing-encantos-monteverde)**  
-An online catalogue for a florist. When a customer picks a bouquet, the site opens WhatsApp with the bouquet already named in the message.
-
 **[Monteverde Rent a Car](https://monteverde-rentacar.st/)**  
 A booking website for a car rental business in São Tomé and Príncipe. I built the search flow so customers can check vehicle availability for their pickup and return dates.
 
